@@ -1,0 +1,6 @@
+{
+  "name": "Resume Analyser",
+  "description": "Analyze resumes against job descriptions using Google Gemini AI to get ATS scores, matching/missing skills, strengths, weaknesses, and recommended improvements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
